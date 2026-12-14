@@ -12,12 +12,12 @@
     "upload": "pnpm build && wrangler versions upload --config dist/server/wrangler.json"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.10",
+    "@astrojs/cloudflare": "^14.4.11",
     "@iconify-json/lucide": "^1.2.165",
-    "astro": "^7.4.14",
+    "astro": "^7.5.0",
     "astro-icon": "^1.2.0",
     "fast-xml-parser": "^5.12.1",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.173.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
