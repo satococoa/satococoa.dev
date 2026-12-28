@@ -13,10 +13,10 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "^14.4.10",
-    "@iconify-json/lucide": "^1.2.167",
+    "@iconify-json/lucide": "^1.2.169",
     "astro": "^7.5.2",
     "astro-icon": "^1.2.0",
-    "fast-xml-parser": "^5.12.1",
+    "fast-xml-parser": "^5.12.2",
     "wrangler": "^4.176.0"
   },
   "devDependencies": {
